@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Inna
 
-<!--
-**Inna1989F/Inna1989F** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior Java Developer
 
-Here are some ideas to get you started:
+## Technologies
+- Java
+- OOP
+- Collections
+- JUnit 5
+- Maven
+- Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+
+
+- 🌱 I’m currently learning
+- Java Core
+- Testing
+- Algorithms
+- 📫 How to reach me: fateevainnessa@gmail.com
 -->
